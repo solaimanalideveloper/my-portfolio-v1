@@ -1,5 +1,41 @@
 const projects = [
   {
+    id: "mentorlagbe",
+    name: "MentorLagbe",
+    tagline: "Tuition and mentorship marketplace",
+    description:
+      "A platform connecting students and tutors. Students can discover and apply to tuition listings, while tutors and admins manage listings, applications, and learning plans.",
+    image: "/project-4.png",
+    imageAlt: "MentorLagbe learning workspace for finding tutors and mentorship",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Better Auth",
+      "Express.js",
+      "MongoDB",
+      "Stripe",
+      "Framer Motion",
+    ],
+    liveUrl: "https://mentorelagbe-client.vercel.app",
+    githubUrl: "https://github.com/solaimanalideveloper/mentorelagbe-client",
+    githubServerUrl:
+      "https://github.com/solaimanalideveloper/mentorlagbe-server",
+    features: [
+      "Search approved tuition listings with filters and pagination.",
+      "Students can apply to tuition listings, save favorites, and manage applications.",
+      "Tutors can create and manage listings and review student applications.",
+      "Role-based dashboards support student, tutor, and admin workflows.",
+      "Stripe Checkout provides one-time payments for Pro plans.",
+    ],
+    challenges:
+      "Connecting Better Auth sessions with JWT-protected API requests while keeping student, tutor, and admin permissions aligned across the client and server.",
+    futurePlans:
+      "Potential improvements include richer tuition discovery filters, clearer application progress updates, and expanded insights for students and tutors.",
+  },
+  {
     id: "bazar-dor",
     name: "Bazar Dor",
     tagline: "Bengali daily market price tracker",
